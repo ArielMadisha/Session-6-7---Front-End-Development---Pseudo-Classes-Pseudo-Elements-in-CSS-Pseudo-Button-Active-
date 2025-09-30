@@ -1,0 +1,20 @@
+.cool-button{
+    padding: 10px 20px ;
+    background-color: rgb(76, 0, 255);
+    border-radius: 8px;
+    color: greenyellow;
+    font-style: italic;
+    font-size: 16px;
+    border: none;
+    transition: all 0.3s ease;
+}
+.cool-button:active{
+    background-color: green;
+    transform: scale(0.95);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* removing the underline */
+.cool-button {
+    text-decoration: none;
+}
